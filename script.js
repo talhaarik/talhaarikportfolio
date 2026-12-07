@@ -96,7 +96,7 @@ const experience = [
     "place": "IZMIR, TURKEY",
     "logo": "35dijital",
     "url": "https://medyaplus.com/",
-    "link": "View MedyaPlus",
+    "link": "View Product",
     "highlights": [
       "Designed MedyaPlus, a modular publishing SaaS platform spanning 6+ core areas: website customization, CMS administration, content publishing, media management, role-based access, and navigation configuration.",
       "Translated publisher requirements into user journeys, scalable Figma design systems, and interactive prototypes.",
@@ -217,9 +217,10 @@ timeline.insertAdjacentHTML('beforeend', experience.map((item) => `
       <div class="window-bar"><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div><span>${item.company}${item.current ? ' · Current' : ''}</span><span class="window-spacer"></span></div>
       <div class="experience-body">
         <div class="company-mark logo-${item.logo}"><img src="/assets/logos/${item.logo}.png" alt="${item.company} logo" loading="lazy" decoding="async" /></div>
-        <div><h3>${item.title}</h3><div class="experience-company">${item.company}${item.url ? ` · <a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.link}</a>` : ''}</div><div class="experience-meta"><span>${item.date}</span>${item.current ? '<span>NOW</span>' : ''}</div><div class="experience-place">${item.place}</div>
+        <div><h3>${item.title}</h3><div class="experience-company">${item.company}</div><div class="experience-meta"><span>${item.date}</span>${item.current ? '<span>NOW</span>' : ''}</div><div class="experience-place">${item.place}</div>
         </div>
           ${item.highlights.length ? `<ul class="experience-highlights">${item.highlights.map((line) => `<li>${line}</li>`).join('')}</ul>` : ''}
+          ${item.url ? `<a class="experience-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.link}</a>` : ''}
           <div class="experience-tags">${item.tags.map((tag) => `<span>${tag}</span>`).join('')}</div>
       </div>
     </div>
